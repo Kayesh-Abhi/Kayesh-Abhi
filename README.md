@@ -1,39 +1,22 @@
 # Kayesh Abhisheka
 
-MSc Data Science graduate with a software engineering background. I build practical data products with Python, SQL, machine learning, geospatial analysis, and interactive dashboards.
+I’m a London-based MSc Data Science graduate from the University of East London (Distinction, 80%), with a BSc (Hons) in Software Engineering from the University of Plymouth. I use SQL, Python and R to investigate how patterns in data change across places and over time. My previous work includes building web and mobile applications and integrating APIs.
 
-## Featured work
+## London neighbourhood crime forecasts
 
-### [London Crime Risk Forecasting Dashboard](https://github.com/Kayesh-Abhi/london-crime-risk-dashboard)
+For my MSc dissertation, I asked whether recent recorded crime improved next-month forecasts beyond demographics, deprivation and transport accessibility. Across 4,807 London neighbourhoods, the Random Forest reduced mean absolute error by **27.3%** against the same-month-last-year baseline on the 2024 holdout. The dashboard lets you compare model errors, inspect borough trends and see where the highest predicted rates fell.
 
-Streamlit dashboard based on my MSc dissertation: **Spatio-Temporal Urban Crime Prediction and Hotspot Detection in London Using Interpretable Machine Learning**.
+[Research question, methods and results](https://github.com/Kayesh-Abhi/london-crime-risk-dashboard) · [Interactive dashboard](https://london-crime-risk-dashboard.streamlit.app/) · [Published model comparison](https://github.com/Kayesh-Abhi/london-crime-risk-dashboard/blob/main/data/final_table_1_model_comparison.csv)
 
-- Built a supervised ML pipeline using London LSOA-month recorded crime data
-- Compared Seasonal Naive, Elastic Net, Random Forest, XGBoost, and LightGBM
-- Selected Random Forest using 2024 holdout performance and hotspot precision
-- Created dashboard views for model metrics, feature importance, prediction trends, and hotspot maps
+## Analysis and software
 
-[Live dashboard](https://london-crime-risk-dashboard.streamlit.app/) | [Repository](https://github.com/Kayesh-Abhi/london-crime-risk-dashboard)
-
-## Technical skills
-
-| Area | Tools and methods |
+| Area | Examples from my work |
 | --- | --- |
-| Data analysis | Python, SQL, Pandas, NumPy, data cleaning, exploratory analysis |
-| Machine learning | Scikit-learn, XGBoost, LightGBM, model evaluation, time-aware validation |
-| Dashboards | Streamlit, Plotly, interactive reporting, data storytelling |
-| Geospatial analysis | LSOA-level analysis, hotspot detection, map-based insights |
-| Software development | Swift, UIKit, Flutter, Dart, Java, C++, Git |
+| Data analysis and reporting | SQL joins and denominator checks, Excel reconciliation, regression diagnostics in R |
+| Spatial analysis | Neighbourhood boundary harmonisation, spatial SQL, mapping in QGIS and spatial autocorrelation |
+| Forecast evaluation | Seasonal baselines, expanding-window validation, feature-set comparisons and permutation importance |
+| Software engineering | API integration and mobile application development. My [Swift memory game](https://github.com/Kayesh-Abhi/Match-App) shows how the card model, collection view and game logic fit together. |
 
-## Other projects
+My research interests include interpretable forecasting, spatial statistics and the use of administrative data to study population health.
 
-- [Small Jobs Finder App](https://github.com/Kayesh-Abhi/small-jobs-finder-app) - Flutter application for posting and finding local jobs
-- [Match App](https://github.com/Kayesh-Abhi/Match-App) - Swift UIKit puzzle card game
-- [War Card Game](https://github.com/Kayesh-Abhi/War-Card-Game) - Swift UIKit card game
-- [Employee Management System QT](https://github.com/Kayesh-Abhi/Employee-management-system-QT) - C++/Qt desktop application
-
-## Current focus
-
-- Building employer-ready data analyst and data science portfolio projects
-- Turning research and coursework into clear, reproducible public repositories
-- Improving dashboard design, SQL practice, and machine learning model interpretation
+[LinkedIn](https://www.linkedin.com/in/kayesh-abhisheka-8264b1196/)
